@@ -1,3 +1,5 @@
+
+
 # Reproduction of DDPM
 I implemented a PyTorch Lightning version of DDPM based on the original TensorFlow source code. The model is 35.7M in size and was tested on CIFAR10-50k (i.e., the CIFAR10 training set). Except for not using gradient clipping, all other settings match the original paper, and the obtained metrics are very close to those reported. Since I lacked reproduction examples while reimplementing the model, I’m sharing this.
 ## Results
@@ -36,7 +38,7 @@ python train_pl.py --dataset cifar10 --log_name fixedflip --pic_size 32 --lr 2e-
 
 ## Checkpoint
 
-[There is test checkpoint: epoch1799.ckpt]( https://pan.baidu.com/s/1464S53IkQg7-LNxF6c1oTw?pwd=nqjt)
+[There is test checkpoint: epoch1799.ckpt](https://pan.baidu.com/s/1464S53IkQg7-LNxF6c1oTw?pwd=nqjt)
 
 ## Requirements.txt
 
